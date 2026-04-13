@@ -1,0 +1,68 @@
+GIT & VERSİYON KONTROLÜ 
+1) Git nedir?
+
+Git, yazılım projelerinde yapılan değişiklikleri kaydeden bir versiyon kontrol sistemidir. Projenin geçmişini saklar ve gerektiğinde eski sürümlere dönmeyi sağlar.
+
+2) Snapshot nedir?
+
+Snapshot, projenin belirli bir andaki halinin kaydıdır. Git her commit işleminde bir snapshot oluşturur.
+
+3) Commit nedir?
+
+Commit, yapılan değişikliklerin Git’e kaydedilmesidir. Her commit bir açıklama ile birlikte saklanır.
+
+Örnek:
+
+“Login sistemi eklendi”
+“Hata düzeltildi”
+4) Branch nedir?
+
+Branch, ana proje üzerinde çalışmayı bozmadan yeni özellik geliştirmek için oluşturulan ayrı geliştirme hattıdır.
+
+Kullanım amacı:
+
+Yeni özellik eklemek
+Deneme yapmak
+Ana projeyi korumak
+5) Merge nedir?
+
+Merge, farklı branch’lerde yapılan değişikliklerin ana branch ile birleştirilmesidir.
+
+Özellik:
+
+Değişiklikler tek projede birleşir
+Geçmiş korunur
+6) Rebase nedir?
+
+Rebase, bir branch’in değişikliklerini başka bir branch’in üzerine taşıyarak geçmişi daha düzenli hale getirme işlemidir.
+
+Özellik:
+
+Daha temiz commit geçmişi oluşturur
+Ancak dikkatli kullanılmalıdır
+7) Merge vs Rebase farkı
+Merge	Rebase
+Geçmiş korunur	Geçmiş yeniden yazılır
+Daha güvenlidir	Daha düzenlidir
+Karmaşık görünür	Daha temiz görünür
+8) Pull Request (PR) nedir?
+
+Pull Request, bir branch’te yapılan değişikliklerin ana projeye eklenmesi için yapılan inceleme talebidir.
+
+9) Pull Request inceleme nasıl yapılır?
+
+Kod incelemesinde şu kriterlere bakılır:
+
+Kod doğru çalışıyor mu?
+Kod okunabilir mi?
+Gereksiz kod var mı?
+Hata riski var mı?
+Mantık doğru mu?
+
+Git:
+
+Versiyon kontrol sistemidir
+Commit ile değişiklikler kaydedilir
+Branch ile paralel geliştirme yapılır
+Merge ve rebase ile kod birleştirilir
+Pull request ile kod kontrol edilerek projeye eklenir
